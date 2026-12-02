@@ -9650,3 +9650,7 @@ test,match_id,date,team,opposition,innings,runs,wickets,ending,short_handed_reas
 2648,1525663,2026-11-23,Bangladesh,South Africa,1,91,10,allout,,lost,no_follow_on,lost_sent_in,cricsheet,South Africa won by an innings and 219 runs
 2648,1525663,2026-11-23,South Africa,Bangladesh,2,494,7,declared,,won,no_follow_on,won_bowl,cricsheet,South Africa won by an innings and 219 runs
 2648,1525663,2026-11-23,Bangladesh,South Africa,3,184,10,allout,,lost,no_follow_on,lost_sent_in,cricsheet,South Africa won by an innings and 219 runs
+2649,1539443,2026-11-27,New Zealand,India,1,356,10,allout,,drawn,no_follow_on,lost_sent_in,cricsheet,Match drawn
+2649,1539443,2026-11-27,India,New Zealand,2,246,10,allout,,drawn,no_follow_on,won_bowl,cricsheet,Match drawn
+2649,1539443,2026-11-27,New Zealand,India,3,307,5,declared,,drawn,no_follow_on,lost_sent_in,cricsheet,Match drawn
+2649,1539443,2026-11-27,India,New Zealand,4,150,1,draw,,drawn,no_follow_on,won_bowl,cricsheet,Match drawn
