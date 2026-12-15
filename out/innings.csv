@@ -9654,3 +9654,6 @@ test,match_id,date,team,opposition,innings,runs,wickets,ending,short_handed_reas
 2649,1539443,2026-11-27,India,New Zealand,2,246,10,allout,,drawn,no_follow_on,won_bowl,cricsheet,Match drawn
 2649,1539443,2026-11-27,New Zealand,India,3,307,5,declared,,drawn,no_follow_on,lost_sent_in,cricsheet,Match drawn
 2649,1539443,2026-11-27,India,New Zealand,4,150,1,draw,,drawn,no_follow_on,won_bowl,cricsheet,Match drawn
+2650,1528711,2026-12-09,Australia,New Zealand,1,379,10,allout,,drawn,no_follow_on,won_bat,cricsheet,Match drawn
+2650,1528711,2026-12-09,New Zealand,Australia,2,480,10,allout,,drawn,no_follow_on,lost_opp_batted,cricsheet,Match drawn
+2650,1528711,2026-12-09,Australia,New Zealand,3,307,6,declared,,drawn,no_follow_on,won_bat,cricsheet,Match drawn
