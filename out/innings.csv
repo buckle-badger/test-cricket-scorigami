@@ -9657,3 +9657,11 @@ test,match_id,date,team,opposition,innings,runs,wickets,ending,short_handed_reas
 2650,1528711,2026-12-09,Australia,New Zealand,1,379,10,allout,,drawn,no_follow_on,won_bat,cricsheet,Match drawn
 2650,1528711,2026-12-09,New Zealand,Australia,2,480,10,allout,,drawn,no_follow_on,lost_opp_batted,cricsheet,Match drawn
 2650,1528711,2026-12-09,Australia,New Zealand,3,307,6,declared,,drawn,no_follow_on,won_bat,cricsheet,Match drawn
+2651,1528712,2026-12-17,New Zealand,Australia,1,384,10,allout,,won,no_follow_on,won_bat,cricsheet,New Zealand won by 77 runs
+2651,1528712,2026-12-17,Australia,New Zealand,2,363,10,allout,,lost,no_follow_on,lost_opp_batted,cricsheet,New Zealand won by 77 runs
+2651,1528712,2026-12-17,New Zealand,Australia,3,329,8,declared,,won,no_follow_on,won_bat,cricsheet,New Zealand won by 77 runs
+2651,1528712,2026-12-17,Australia,New Zealand,4,273,10,allout,,lost,no_follow_on,lost_opp_batted,cricsheet,New Zealand won by 77 runs
+2652,1525671,2026-12-17,England,South Africa,1,372,10,allout,,won,no_follow_on,won_bat,cricsheet,England won by 218 runs
+2652,1525671,2026-12-17,South Africa,England,2,150,10,allout,,lost,no_follow_on,lost_opp_batted,cricsheet,England won by 218 runs
+2652,1525671,2026-12-17,England,South Africa,3,328,8,declared,,won,no_follow_on,won_bat,cricsheet,England won by 218 runs
+2652,1525671,2026-12-17,South Africa,England,4,332,10,allout,,lost,no_follow_on,lost_opp_batted,cricsheet,England won by 218 runs

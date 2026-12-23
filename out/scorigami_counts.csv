@@ -149,7 +149,7 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 147,26,18,0,0,3,5,0,0,0,all out
 148,28,22,3,1,1,1,0,0,0,all out
 149,23,20,0,0,1,2,0,0,0,all out
-150,24,21,0,0,2,1,0,0,0,all out
+150,25,22,0,0,2,1,0,0,0,all out
 151,22,17,1,1,2,1,0,0,0,all out
 152,28,21,2,1,0,4,0,0,0,all out
 153,26,15,1,3,2,5,0,0,0,all out
@@ -272,7 +272,7 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 270,20,14,1,2,0,3,0,0,0,all out
 271,23,17,1,2,1,2,0,0,0,all out
 272,36,28,1,5,0,2,0,0,0,all out
-273,31,25,0,3,0,3,0,0,0,all out
+273,32,26,0,3,0,3,0,0,0,all out
 274,24,19,1,2,0,2,0,0,0,all out
 275,33,24,3,3,1,2,0,0,0,all out
 276,23,18,0,2,3,0,0,0,0,all out
@@ -327,11 +327,11 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 325,25,14,2,8,0,1,0,0,0,all out
 326,29,23,2,2,1,1,0,0,0,all out
 327,23,20,2,1,0,0,0,0,0,all out
-328,31,27,0,2,0,2,0,0,0,all out
-329,19,16,0,1,1,1,0,0,0,all out
+328,32,27,0,3,0,2,0,0,0,all out
+329,20,16,0,2,1,1,0,0,0,all out
 330,16,14,0,2,0,0,0,0,0,all out
 331,22,19,0,3,0,0,0,0,0,all out
-332,21,15,1,4,1,0,0,0,0,all out
+332,22,16,1,4,1,0,0,0,0,all out
 333,18,14,1,2,0,1,0,0,0,all out
 334,21,15,0,1,1,4,0,0,0,all out
 335,20,16,0,3,0,1,0,0,0,all out
@@ -362,7 +362,7 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 360,15,13,0,2,0,0,0,0,0,all out
 361,17,12,1,4,0,0,0,0,0,all out
 362,20,11,1,5,2,1,0,0,0,all out
-363,12,11,1,0,0,0,0,0,0,all out
+363,13,12,1,0,0,0,0,0,0,all out
 364,17,15,0,1,0,1,0,0,0,all out
 365,17,13,0,4,0,0,0,0,0,all out
 366,17,14,0,3,0,0,0,0,0,all out
@@ -371,7 +371,7 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 369,26,20,1,2,1,2,0,0,0,all out
 370,15,11,1,1,0,2,0,0,0,all out
 371,17,13,0,2,0,2,0,0,0,all out
-372,10,8,0,2,0,0,0,0,0,all out
+372,11,9,0,2,0,0,0,0,0,all out
 373,20,16,0,3,1,0,0,0,0,all out
 374,12,10,1,1,0,0,0,0,0,all out
 375,18,14,0,2,0,2,0,0,0,all out
@@ -383,7 +383,7 @@ total,innings,allout,allout_short,declared,chase,draw,other,forfeit,awarded,stat
 381,14,9,1,2,0,2,0,0,0,all out
 382,18,14,0,1,1,2,0,0,0,all out
 383,11,10,0,1,0,0,0,0,0,all out
-384,15,12,0,3,0,0,0,0,0,all out
+384,16,13,0,3,0,0,0,0,0,all out
 385,13,9,0,3,0,1,0,0,0,all out
 386,18,15,1,2,0,0,0,0,0,all out
 387,23,16,0,6,1,0,0,0,0,all out
